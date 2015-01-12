@@ -1,6 +1,6 @@
-http://Cstineyb.github.io/p1-persona/
+#Stina Hansen
 
-Stina Hansen
+http://Cstineyb.github.io/p1-persona/
 
 ## What are their problems?
 

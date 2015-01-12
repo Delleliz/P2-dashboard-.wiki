@@ -1,5 +1,7 @@
 http://Cstineyb.github.io/p1-persona/
 
+Stina Hansen
+
 ## What are their problems?
 
 * Not visually appealing 

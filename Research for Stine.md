@@ -1,4 +1,4 @@
-https://github.com/CStineyb/p1-persona
+http://Cstineyb.github.io/p1-persona/
 
 ## What are their problems?
 

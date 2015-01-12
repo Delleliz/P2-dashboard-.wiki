@@ -2,11 +2,11 @@ http://Cstineyb.github.io/p1-persona/
 
 ## What are their problems?
 
-*Not visually appealing 
-*Lack of hierarchy
-*Too much information
+* Not visually appealing 
+* Lack of hierarchy
+* Too much information
 
-*No interest in social media 
+* No interest in social media 
 
 ## Define hierarchy needs/wants.
 

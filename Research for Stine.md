@@ -5,7 +5,6 @@ http://Cstineyb.github.io/p1-persona/
 * Not visually appealing 
 * Lack of hierarchy
 * Too much information
-
 * No interest in social media 
 
 ## Define hierarchy needs/wants.
